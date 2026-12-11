@@ -1,0 +1,1 @@
+window.KC_VOLS = [];
